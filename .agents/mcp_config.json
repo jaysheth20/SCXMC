@@ -1,0 +1,29 @@
+{
+    "mcpServers": {
+        "Sitecore": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@antonytm/mcp-sitecore-server@2.0.5"
+            ],
+            "disabled": false,
+            "env": {
+                "GRAPHQL_API_KEY": "",
+                "GRAPHQL_ENDPOINT": "https://xmc-sourceved1a6db-sourceved65ff-devd331.sitecorecloud.io/sitecore/api/graph",
+                "GRAPHQL_HEADERS": "",
+                "GRAPHQL_SCHEMAS": "edge",
+                "ITEM_SERVICE_DOMAIN": "sitecore",
+                "ITEM_SERVICE_PASSWORD": "",
+                "ITEM_SERVICE_SERVER_URL": "https://xmc-sourceved1a6db-sourceved65ff-devd331.sitecorecloud.io/",
+                "ITEM_SERVICE_USERNAME": "",
+                "POWERSHELL_DOMAIN": "sitecore",
+                "POWERSHELL_PASSWORD": "",
+                "POWERSHELL_SERVER_URL": "https://xmc-sourceved1a6db-sourceved65ff-devd331.sitecorecloud.io/",
+                "POWERSHELL_USERNAME": "",
+                "AUTHORING_CLIENT_ID": "sJV5Win9Qjdbvxs8TPSgfSYnpyD4szD3",
+                "AUTHORING_CLIENT_SECRET": "wNASEPTwhUKlCxLZiI3A9ohuaLfcTAnEQu6-k19VmFVxMi-MokiAXeFgQwa7FigP",
+                "TRANSPORT": "stdio"
+            }
+        }
+    }
+}
