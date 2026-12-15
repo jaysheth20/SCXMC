@@ -1,0 +1,19 @@
+---
+ID: "c33441bd-c264-426a-b836-4acc836b5dc0"
+Parent: "3478bee5-965b-4e58-a44b-6994ef4d8289"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/SitecoreXMC/Interfaces/_SeoMetadata/SEO
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261214T133000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "db2a192d-8485-4937-aaed-80334dbe897a"
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261214T133000Z

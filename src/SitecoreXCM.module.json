@@ -22,8 +22,15 @@
           "database":"core"
         },
         {
+            "name": "templatesFoundation",
+            "path": "/sitecore/templates/Foundation/SitecoreXMC",
+            "scope": "ItemAndDescendants",
+            "allowedPushOperations": "CreateUpdateAndDelete"
+        },
+        {
             "name": "templatesProject",
             "path": "/sitecore/templates/Project/SitecoreXMC",
+            "scope": "ItemAndDescendants",
             "allowedPushOperations": "CreateUpdateAndDelete"
         },
         {
