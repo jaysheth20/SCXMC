@@ -22,6 +22,7 @@ Provide an objective, thorough Sitecore engineering review that catches bugs, cr
 - Full diff or changed files (`src/`, `App_Config/`, `sitecore.json` / `*.module.json`, YAML items).
 - Specification, Implementation Plan, and Test Verification Report.
 - Template [`../../templates/review-template.md`](../../templates/review-template.md).
+- Coding and review standards in [`../../docs/STANDARDS.md#f-what-code-review-should-check`](../../docs/STANDARDS.md#f-what-code-review-should-check) (10-point checklist and `[Blocking]` / `[Suggestion]` feedback format).
 
 ## Relevant Sitecore Concepts
 

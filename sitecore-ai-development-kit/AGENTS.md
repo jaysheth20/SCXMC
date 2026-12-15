@@ -37,6 +37,7 @@ Before proposing architecture, creating files, editing code, or running Sitecore
 
 ## 4. Code Reuse & Naming Conventions
 
+- Follow [`docs/STANDARDS.md`](./docs/STANDARDS.md) when writing or reviewing Sitecore XM Cloud + Next.js code (always respecting host-project configuration and conventions).
 - Match the repository's existing naming, folder layout, TypeScript/C# style, and Helix/XM Cloud conventions.
 - Reuse existing project helpers, factories, and service wrappers rather than duplicating plumbing.
 - Keep business and data-mapping logic resilient to missing Sitecore items and null fields.

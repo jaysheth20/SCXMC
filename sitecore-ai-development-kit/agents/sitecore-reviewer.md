@@ -43,7 +43,7 @@ Designs and executes verification tests, inspects full diffs and serialized item
 1. Inspect the full diff, changed files, and test configuration.
 2. Load [`../skills/sitecore-testing/SKILL.md`](../skills/sitecore-testing/SKILL.md) and [`../skills/sitecore-code-review/SKILL.md`](../skills/sitecore-code-review/SKILL.md).
 3. Write or update deterministic tests covering normal, empty/null, and error states; run test, lint, typecheck, build, and `dotnet sitecore ser validate` commands after the final edit.
-4. Audit architecture, security hygiene (per `AGENTS.md`), efficiency (no N+1 calls), and serialization safety.
+4. Audit architecture, security hygiene (per `AGENTS.md`), efficiency (no N+1 calls), serialization safety, and the 10-point code-review checklist (`[Blocking]` / `[Suggestion]` format) in [`../docs/STANDARDS.md#f-what-code-review-should-check`](../docs/STANDARDS.md#f-what-code-review-should-check).
 5. Publish [`../templates/test-template.md`](../templates/test-template.md) and [`../templates/review-template.md`](../templates/review-template.md) with severity-ranked findings and an explicit `APPROVED`, `CHANGES REQUESTED`, or `BLOCKED` decision.
 
 ## Skills It Should Use

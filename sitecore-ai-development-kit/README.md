@@ -55,6 +55,7 @@ sitecore-ai-development-kit/
 │   ├── feature-development-workflow.md
 │   └── greenfield-scratch-development.md
 └── docs/
+    ├── STANDARDS.md
     ├── architecture.md
     ├── agent-workflow.md
     ├── skill-guide.md
@@ -82,6 +83,7 @@ This kit focuses on **Sitecore XM Cloud (SitecoreAI)** core workflows — SaaS C
 ## Documentation
 
 - [Core Agent Instructions](./AGENTS.md)
+- [Coding & Review Standards](./docs/STANDARDS.md) — Sitecore XM Cloud + Next.js coding, TypeScript/React, and code-review standards for developers and AI assistants.
 - [Kit Architecture](./docs/architecture.md)
 - [Multi-Agent Workflow](./docs/agent-workflow.md)
 - [Skill Authoring & Usage Guide](./docs/skill-guide.md)
